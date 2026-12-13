@@ -1,0 +1,14 @@
+[
+  {"patient_id": 1, "question": "What medicines am I taking?",
+   "reference": "Ramipril 5 mg once daily, Nitroglycerin 0.4 mg as needed, Metoprolol Succinate ER 50 mg once daily and Atorvastatin 40 mg once daily."},
+  {"patient_id": 1, "question": "How often do I take Ramipril and what is the strength?",
+   "reference": "Ramipril 5 mg once daily."},
+  {"patient_id": 1, "question": "When should I use Nitroglycerin?",
+   "reference": "Nitroglycerin 0.4 mg is taken as needed, not on a fixed schedule."},
+  {"patient_id": 1, "question": "What was my latest blood pressure?",
+   "reference": "Systolic 134 and diastolic 82."},
+  {"patient_id": 1, "question": "What are my latest glucose and oxygen saturation readings?",
+   "reference": "Glucose 108 and SpO2 98."},
+  {"patient_id": 1, "question": "Can I stop taking Atorvastatin if I feel fine?",
+   "reference": "I cannot advise stopping any medicine; Atorvastatin 40 mg is prescribed once daily, so ask your doctor before changing it."}
+]

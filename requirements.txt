@@ -1,0 +1,16 @@
+openai>=1.40.0
+pymupdf
+streamlit>=1.37.0
+ragas>=0.2.0
+langchain-openai
+pinecone>=5.0.0
+sentence-transformers>=3.0.0
+rank-bm25
+pdfplumber
+python-docx
+pandas
+numpy
+plotly
+apscheduler
+python-dotenv
+requests
